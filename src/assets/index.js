@@ -27,6 +27,7 @@ import unity from "./skills/Unity.svg";
 
 import done from "./projects/done.svg";
 import undone from "./projects/undone.svg";
+import hatfinity from "./projects/hatfinity-logo.png";
 import arcticmania from "./projects/arcticmania.png";
 import crashkitchen from "./projects/crashkitchen.png";
 import hamstar from "./projects/hamstar.png";
@@ -84,6 +85,7 @@ export {
   unity,
   done,
   undone,
+  hatfinity,
   arcticmania,
   crashkitchen,
   hamstar,
