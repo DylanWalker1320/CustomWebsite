@@ -6,7 +6,7 @@ import { heroIcons } from "../constants";
 import { ScrollParallax } from "react-just-parallax";
 import { useRef } from "react";
 import Notification from "./Notification";
-import WebsiteDemo from "../assets/WebsiteDemo.mp4";
+import WebsiteDemo from "../assets/WebsiteVideo.mp4";
 
 const Hero = () => {
   const parallaxRef = useRef(null);
