@@ -67,7 +67,7 @@ export const projects = [
     title: "Hatfinity",
     text: "Simple rogue-like game where you play as a wizard collecting hats and killing enemies by mixing together base elemental spells. Currently in development and will be released on Steam soon!",
     date: "Summer 2026",
-    status: "in progress",
+    status: "done",
     link: "https://store.steampowered.com/app/4408850/Hatfinity/",
     imageUrl: hatfinity,
     colorful: true,
